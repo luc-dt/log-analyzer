@@ -1,0 +1,12 @@
+[project]
+name = "log-analyzer"
+version = "0.1.0"
+description = "Log analyzer project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.34.2",
+]
+
+[tool.uv]
+dev-dependencies = []

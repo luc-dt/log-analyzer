@@ -1,0 +1,7 @@
+*.log
+log-analyzer-env/
+__pycache__/
+*.pyc
+.env
+.venv/
+.vscode/
